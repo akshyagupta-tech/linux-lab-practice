@@ -1,0 +1,36 @@
+    1  mkdir -p ~/linux_lab
+    2  cd ~/linux_lab
+    3  echo "Linux Lab Practice Work" > notes.txt
+    4  git config --global user.name "Akshya Gupta"
+    5  git config --global user.email "akshyagupta439@gmail.com"
+    6  git init
+    7  git add .
+    8  git commit -m "First commit of linux lab"
+    9  git branch -M main
+   10  git remote add origin https://github.com/akshyagupta-tech/linux-lab-practice.git
+   11  git push -u origin main
+   12  exit
+   13  git clone https://github.com/akshyagupta-tech/linux-lab-practice.git
+   14  cd linux-lab-practice
+   15  ls -la
+   16  cat > file.txt
+   17  cp file.txt file1.txt
+   18  cat file.txt
+   19  head -n 3 file.txt
+   20  tail -n 2 file.txt
+   21  grep "APPLE" file.txt
+   22  wc -l file.txt
+   23  sort file.txt
+   24  apt update && apt install -y zip unzip
+   25  zip archive.zip file.txt file1.txt
+   26  unzip -l archive.zip
+   27  unzip -o archive.zip -d extracted/
+   28  ls -la extracted/
+   29  cat > my_script.sh
+   30  chmod +x my_script.sh
+   31  ./my_script.sh
+   32  ps
+   33  ps -f
+   34  df -h
+   35  free -h
+   36  history > lab_commands.txt
