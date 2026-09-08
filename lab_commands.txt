@@ -1,119 +1,43 @@
-    1  mkdir -p ~/linux_lab
-    2  cd ~/linux_lab
-    3  echo "Linux Lab Practice Work" > notes.txt
-    4  git config --global user.name "Akshya Gupta"
-    5  git config --global user.email "akshyagupta439@gmail.com"
-    6  git init
-    7  git add .
-    8  git commit -m "First commit of linux lab"
-    9  git branch -M main
-   10  git remote add origin https://github.com/akshyagupta-tech/linux-lab-practice.git
-   11  git push -u origin main
-   12  exit
-   13  git clone https://github.com/akshyagupta-tech/linux-lab-practice.git
-   14  cd linux-lab-practice
-   15  ls -la
-   16  cat > file.txt
-   17  cp file.txt file1.txt
-   18  cat file.txt
-   19  head -n 3 file.txt
-   20  tail -n 2 file.txt
-   21  grep "APPLE" file.txt
-   22  wc -l file.txt
-   23  sort file.txt
-   24  apt update && apt install -y zip unzip
-   25  zip archive.zip file.txt file1.txt
-   26  unzip -l archive.zip
-   27  unzip -o archive.zip -d extracted/
-   28  ls -la extracted/
-   29  cat > my_script.sh
-   30  chmod +x my_script.sh
-   31  ./my_script.sh
-   32  ps
-   33  ps -f
-   34  df -h
-   35  free -h
-   36  history > lab_commands.txt
-   37  git add .
-   38  git commit -m "Completed Linux lab practice session"
-   39  git push
-   40  echo "Testing compression" > test.txt
-   41  gzip test.txt
-   42  ls -l test.txt.gz
-   43  gunzip test.txt.gz
-   44  bzip2 test.txt.gz
-   45  bzip2 test.txt
-   46  bunzip2 test.txt.bz2
-   47  touch program.py main.c notes.txt
-   48  zip archive.zip program.py main.c notes.txt
-   49  unzip -l archive.zip
-   50  ps
-   51  ps -e
-   52  ps -f
-   53  pgrep bash
-   54  sleep 200 &
-   55  PID=$!
-   56  kill $PID
-   57  sleep 200 &
-   58  killall sleep
-   59  nice -n 10 sleep 50 &
-   60  top
-   61  apt update && apt install -y net-tools iproute2 iputils-ping dnsutils
-   62  ping -c 3 google.com
-   63  ifconfig
-   64  ip addr
-   65  route -n
-   66  host google.com
-   67  hostname
-   68  cat > smallest.sh << 'EOF'
+    1  git clone https://github.com/akshyagupta-tech/linux-lab-practice.git
+    2  cd linux-lab-practice
+    3  ls -la
+    4  cat > for_loop.sh << 'EOF'
 #!/bin/bash
-read -p "Enter first number: " a
-read -p "Enter second number: " b
-read -p "Enter third number: " c
-if [ $a -le $b ] && [ $a -le $c ]; then
-echo "Smallest number is: $a"
-elif [ $b -le $a ] && [ $b -le 
-cat > smallest.sh << 'EOF'
-#!/bin/bash
-read -p "Enter first number: " a
-read -p "Enter second number: " b
-read -p "Enter third number: " c
-if [ $a -le $b ] && [ $a -le $c ]; then
-echo "Smallest number is: $a"
-elif [ $b -le $a ] && [ $b -le 
-
-
-   69  cat > abc.sh << 'EOF'
-#!/bin/bash
-read -p "Enter first number: " a
-read -p "Enter second number: " b
-read -p "Enter third number: " c
-
-if [ $a -le $b ] && [ $a -le $c ]; then
-    echo "Smallest number is: $a"
-elif [ $b -le $a ] && [ $b -le $c ]; then
-    echo "Smallest number is: $b"
-else
-    echo "Smallest number is: $c"
-fi
+echo "Printing 1 to 10 using for loop:"
+for i in {1..10}; do
+echo $i
+done
 EOF
 
-   70  chmod +x abc.sh
-   71  ./abc.sh
-   72  cat > Smallest.sh << 'EOF'
+    5  chmod +x for_loop.sh
+    6  ./for_loop.sh
+    7  cat > while_loop.sh << 'EOF'
 #!/bin/bash
-read -p "Enter first number: " a
-read -p "Enter second number: " b
-read -p "Enter third number: " c
-if [ $a -le $b ] && [ $a -le $c ]; then
-echo "Smallest number is: $a"
-elif [ $b -le $a ] && [ $b -le $c ]; then
-echo "Smallest number is: $b"
-else
-echo "Smallest number is: $c"
-fi
+echo "Printing 1 to 10 using while loop:"
+i=1
+while [$i -le to 10 ]; do
+echo $i
+i=$((i+1))
+done
 EOF
 
-   73  chmod +x Smallest.sh
-   74  ./Smallest.sh
-   75  history > lab_commands.txt
+    8  chmod +x while_loop.sh
+    9  ./while_loop.sh
+   10  cat > while_loop.sh << 'EOF'
+#!/bin/bash
+echo "Printing 1 to 10 using while loop:"
+i=1
+while [ $i -le 10 ]; do
+echo $i
+i=$((i+1))
+done
+EOF
+
+   11  chmod +x while_loop.sh
+   12  ./while_loop.sh
+   13  cat > fcfs.c << 'EOF'
+#include <stdio.h>
+int main() {
+
+   14  rm -f fcfs.c
+   15  history > lab_commands.txt
